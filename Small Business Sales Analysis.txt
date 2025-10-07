@@ -1,0 +1,26 @@
+# Small Business Sales Analysis (Power BI)
+This project analyzes sales performance across product categories and time using Power BI.
+
+## 🧰 Tools Used
+- Power BI Desktop
+- CSV Dataset (from Kaggle)
+
+## 📊 Key Objectives
+- Track total and net sales by product type
+- Analyze sales trends over time
+- Identify top-performing categories
+
+## 📈 Key Insights
+- December 2019 shows peak sales activity.
+- Basket categories drive the most revenue.
+- Discounts affect net profits significantly.
+- The growth has been progressive, increasing yearly.
+
+## 📂 Project Structure
+- `/data` – raw datasets
+- `/visuals` – dashboard screenshots
+- `/report` – insight documentation
+- `SmallBusinessSales.pbix` – main Power BI file
+
+## 👨‍💻 Author
+David Dokbilla Pii – Aspiring Data Analyst
